@@ -8,10 +8,11 @@ I build AI agents and the Python backends behind them. Then I try to break them 
 
 | Project | What it does | Built with |
 |---|---|---|
+| [ScanProof](https://github.com/abhiram-120/scanproof) | Reads scanned invoices, checks the maths, and asks a person only about what it isn't sure of | Python, FastAPI, Tesseract, OpenCV, Docker |
 | [AgentProbe](https://github.com/abhiram-120/agentprobe) | Tests AI agents for wrong tool calls, prompt injection, data leaks and made-up answers | Python, Gemini, Claude, MCP, pytest |
-| [Signal Agent](https://github.com/abhiram-120/fuller-abhi) | Turns a plain-English query into scored leads with reasons, contacts and draft emails, for about $0.15 a run | Python, Gemini, Tavily, Hunter.io |
-| [Anomaly Detection](https://github.com/abhiram-120/bitcoin-anamoly-project) | Flags unusual bank transactions with velocity, location and amount rules | FastAPI, PostgreSQL, Redis, Docker |
-| [Support Assistant](https://github.com/abhiram-120/kinsta-support-ext) | Chrome extension that summarises support chats and drafts a reply for a person to send | JavaScript, Claude API |
+| [Signal Agent](https://github.com/abhiram-120/ai-signal-agent) | Turns a plain-English query into scored leads with reasons, contacts and draft emails, for about $0.15 a run | Python, Gemini, Tavily, Hunter.io |
+| [Anomaly Detection](https://github.com/abhiram-120/transaction-anomaly-detector) | Flags unusual bank transactions with velocity, location and amount rules | FastAPI, PostgreSQL, Redis, Docker |
+| [Support Assistant](https://github.com/abhiram-120/ai-support-assistant) | Chrome extension that summarises support chats and drafts a reply for a person to send | JavaScript, Claude API |
 
 ## At work
 
