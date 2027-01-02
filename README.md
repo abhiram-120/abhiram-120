@@ -1,27 +1,48 @@
 # Hi, I'm Abhiram
 
-I build AI agents and the Python backends behind them. Then I try to break them before a customer does.
+**AI full-stack software engineer.** I build with Next.js, React, TypeScript, Node.js and Python, from the UI to the API to the database.
 
-**Start with [AgentProbe](https://github.com/abhiram-120/agentprobe).** It's a support agent plus a test suite that attacks it. One planted order note got the agent to issue a refund. I fixed it, and the pass rate went from 19/20 to 20/20.
+I drive AI coding tools; they don't drive me. I know when to let Claude Code and Cursor run, when to stop them, and how to spot code that looks right but isn't.
+
+## Start here
+
+**[AgentProbe](https://github.com/abhiram-120/agentprobe)** is a support agent plus a test suite that attacks it. A hidden instruction in an order note got the agent to issue a refund. I fixed it, and the pass rate went from 19/20 to 20/20.
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [ScanProof](https://github.com/abhiram-120/scanproof) | Reads scanned invoices, checks the maths, and asks a person only about what it isn't sure of | Python, FastAPI, Tesseract, OpenCV, Docker |
-| [AgentProbe](https://github.com/abhiram-120/agentprobe) | Tests AI agents for wrong tool calls, prompt injection, data leaks and made-up answers | Python, Gemini, Claude, MCP, pytest |
-| [Signal Agent](https://github.com/abhiram-120/ai-signal-agent) | Turns a plain-English query into scored leads with reasons, contacts and draft emails, for about $0.15 a run | Python, Gemini, Tavily, Hunter.io |
-| [Anomaly Detection](https://github.com/abhiram-120/transaction-anomaly-detector) | Flags unusual bank transactions with velocity, location and amount rules | FastAPI, PostgreSQL, Redis, Docker |
+| [AgentProbe](https://github.com/abhiram-120/agentprobe) | Tests AI agents for wrong tool calls, prompt injection, data leaks and made-up answers | Python, MCP, pytest |
+| [Receipts](https://github.com/abhiram-120/receipts) | Scans a store page and blocks any ticket that can't quote the HTML proving it | TypeScript, Next.js, React, Playwright |
+| [ScanProof](https://github.com/abhiram-120/scanproof) | Reads scanned invoices, checks the maths, and asks a person only about what it isn't sure of | Python, FastAPI, Tesseract, Docker |
+| [Anomaly Detection](https://github.com/abhiram-120/transaction-anomaly-detector) | Flags unusual bank transactions using velocity, location and amount rules | FastAPI, PostgreSQL, Redis, Docker |
 | [Support Assistant](https://github.com/abhiram-120/ai-support-assistant) | Chrome extension that summarises support chats and drafts a reply for a person to send | JavaScript, Claude API |
 
-## At work
+## Problems I've fixed in production
 
-At Tulkka, an edtech company with 20K+ users, I built a voice agent that calls churned students and an agent that turns support tickets into Jira tickets, with a person approving each one. I also built a matching API that cut a 10-minute manual teacher search to about 11 seconds.
+At Tulkka, a live edtech platform with real payments:
+
+- **Duplicate invoices:** two jobs could send the same invoice. Each job now reserves it first.
+- **Slow matching API:** cut from about 113s to 11s by replacing per-teacher queries with 5 batched ones.
+- **Database at 100% CPU:** stopped an endless reload of about 1,700 rows a minute and fixed two slow lookups.
+- **Payments hitting the wrong record:** fixed it and added 29 tests, 18 of which fail on the old code.
+
+I also merged 70+ front-end PRs there and built a notification system with 15 protected endpoints.
+
+## Stack
+
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS
+**Backend:** Node.js, Python, FastAPI, REST APIs
+**Data and infrastructure:** MySQL, PostgreSQL, Redis, Docker, GitHub Actions
+**AI:** tool-calling agents, evals, MCP, Claude and Gemini APIs
 
 ## How I build
 
-Rules that matter go in code, not in the prompt. A person approves anything risky. If I can't measure it, I don't call it done.
+- Find the root cause before changing code.
+- Put rules that matter in code, not in a prompt.
+- Have a person approve anything risky.
+- If a test can't prove it, it isn't done.
 
 ## Contact
 
-Open to remote AI engineering roles: [abhiram162005@gmail.com](mailto:abhiram162005@gmail.com) or [LinkedIn](https://www.linkedin.com/in/abhi-ram-569b67247/)
+Open to remote full-stack and AI engineering roles: [abhiram162005@gmail.com](mailto:abhiram162005@gmail.com)
